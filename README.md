@@ -42,6 +42,7 @@ I also create beginner-friendly cybersecurity content and share interesting thin
 - **GitHub:** [Vatsal-Shashwat](https://github.com/Vatsal-Shashwat)
 - **TryHackMe:** [VatsalShashwat](https://tryhackme.com/p/VatsalShashwat)
 - **Instagram:** [@obsivyx](https://www.instagram.com/obsivyx/)
+- **Dev Community:** [VatsalShaswat](https://dev.to/vatsal_kashyap_71a958ec29) 
 
 Feel free to explore my repositories, share feedback, or connect if you're interested in cybersecurity and technology.
 
