@@ -6,7 +6,7 @@ Most of my time goes into Python, web security, networking, and building small s
 
 ## 🛠️ Tech & Skills
 
-- **Languages:** Python, JavaScript (Basics), HTML, CSS
+- **Languages:** C, C++, Python, PHP, JavaScript 
 - **Operating Systems:** Linux, Windows
 - **Security:** Web Application Security, Networking, Reconnaissance, Vulnerability Assessment
 - **Tools:** Nmap, httpx, dnsx, Nuclei, Katana, Git
@@ -33,7 +33,7 @@ I'm currently focused on improving my Python skills, understanding web technolog
 
 ## 🌱 A Little More About Me
 
-Apart from coding and cybersecurity, I enjoy learning about technology, business, and psychology.
+Apart from coding and cybersecurity, I enjoy learning about technology, AI, business, and psychology.
 
 I also create beginner-friendly cybersecurity content and share interesting things I learn along the way.
 
