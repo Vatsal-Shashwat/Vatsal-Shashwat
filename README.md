@@ -1,55 +1,51 @@
-<!-- Introduction -->
-# Hi there, I'm Vatsal Shashwat 👋
-I'm a cybersecurity enthusiast and bug bounty hunter with a passion for developing applications.
+Hey, I'm Vatsal 👋
 
-<!-- Skills & Expertise -->
-## 🔧 Skills & Expertise
-- Application Development (Web, Mobile, Desktop)
-- Penetration Testing
-- Vulnerability Assessment
-- Secure Coding Practices
-- API Security
-- Cryptography
+I'm learning cybersecurity by building things, breaking my own code, and trying to understand what's actually happening behind the screen.
 
-<!-- Projects -->
-## 💼 Projects
-### [BugHunter-s-Arsenal 🐞](https://github.com/Vatsal-Shashwat/BugHunter-s-Arsenal/)
-"Your ultimate toolkit for bug hunting! Checklists, tools, and resources to uncover vulnerabilities. Let's hunt bugs together! 🐞".
+Most of my time goes into Python, web security, networking, and small tools that make security work a little easier. I'm still learning, so this profile is basically my public notebook — projects, experiments, fixes, and the occasional messy first attempt.
 
-### [SubHound 🕵️‍♂️](https://github.com/Vatsal-Shashwat/SubHound)
-Uncover subdomains with this Python script.
+🔧 What I'm Working With
 
-### [DirHound 🕵️‍♂️](https://github.com/Vatsal-Shashwat/SubHound)
-Discover hidden directories using this Python script.
+- Programming: Python, JavaScript basics, HTML, CSS
+- Systems: Linux, command line, Git and GitHub
+- Security: Networking fundamentals, web application security, recon, and vulnerability research
+- Tools I'm Exploring: Nmap, httpx, dnsx, Nuclei, Katana and other security tools
 
-### [JS-Security-Analyzer 🕵️‍♂️](https://github.com/Vatsal-Shashwat/JS-Security-Analyzer)
-Detect sensitive info in JS files, secure web apps. Find passwords, API keys, tokens. Easy setup, clear reports. Contribute to web security.
+I'm most comfortable writing Python scripts and CLI tools right now. I'm working on getting better at writing clean code, documenting it properly, and understanding the fundamentals instead of just running tools.
 
-### 🔐💻 Cybersecurity Playground: Explore My Adventures! 💻🔐
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-VatsalShashwat-blue?style=for-the-badge&logo=TryHackMe)](https://tryhackme.com/p/VatsalShashwat)
-<!--[![Hack The Box](http://www.hackthebox.eu/badge/image/YOUR_PROFILE_ID)](https://www.hackthebox.eu/home/users/profile/YOUR_PROFILE_ID)>
+💻 A Few Things I've Built
 
-<!-- Bug Bounty Contributions -->
-## 🐛 Bug Bounty Contributions
-- [BugCrowd](https://bugcrowd.com/VatsalShaswat): 🔒 Aspiring Ethical Hacker | Cybersecurity Enthusiast 🔒
-- [Hackerone](https://hackerone.com/vatsalshashwat?type=user): 🔒 Aspiring Ethical Hacker | Cybersecurity Enthusiast 🔒
-<!-- Certificates & Achievements -->
-<!-- ## 🏆 Certificates & Achievements
-- Certified Ethical Hacker (CEH)
-- Offensive Security Certified Professional (OSCP) -->
+Project| What it does
+"HeaderHound" (https://github.com/Vatsal-Shashwat/HeaderHound)| A Python CLI project for checking and working with HTTP security headers.
+"JS-Security-Analyzer" (https://github.com/Vatsal-Shashwat/JS-Security-Analyzer)| Looks through JavaScript files for potentially exposed sensitive strings.
+"SubHound" (https://github.com/Vatsal-Shashwat/SubHound)| A small Python project for subdomain discovery.
+"DirHound" (https://github.com/Vatsal-Shashwat/DirHound)| A directory discovery tool I'm building and improving.
+"Port Scanner" (https://github.com/Vatsal-Shashwat/Port_Scanner)| A project to learn the basics of port scanning and network services.
+"BugHunter's Arsenal" (https://github.com/Vatsal-Shashwat/BugHunter-s-Arsenal)| Notes, checklists, and useful resources for learning web security and bug bounty workflows.
+"DNSGather" (https://github.com/Vatsal-Shashwat/DNSGather-)| A project focused on collecting DNS and subdomain-related information.
 
-<!-- Open Source Contributions -->
-## 🌐 Open Source Contributions
-- [Repository Name 1](link-to-repo-1): Brief description of your contribution.
-- [Repository Name 2](link-to-repo-2): Brief description of your contribution.
+These are learning projects, not polished commercial tools. I keep coming back to them to improve the code and understand what I could have done better.
 
-<!-- Connect with Me -->
-## 📫 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](link-to-linkedin)
-[![Twitter](https://img.shields.io/badge/Twitter-Follow-blue?style=flat&logo=twitter)](link-to-twitter)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-blue?style=flat&logo=instagram)](https://www.instagram.com/cybershieldinsight/)
-[![Website](https://img.shields.io/badge/Website-Visit-blue?style=flat&logo=wordpress)](https://example.com/)
+📚 Currently Learning
 
-<!-- Let's Connect -->
-## 📣 Let's Connect!
-Feel free to reach out to me for collaboration, job opportunities, or to discuss anything related to cybersecurity or application development.
+- Getting stronger with Python and writing better CLI applications
+- HTTP, DNS, networking, and how web applications fit together
+- Web application security and responsible testing in labs and authorized programs
+- Reading other people's code and improving my own project documentation
+- Exploring the overlap between cybersecurity and AI
+
+🌱 Outside the Terminal
+
+I also enjoy writing beginner-friendly cybersecurity content and sharing what I learn. Explaining a topic is one of the best ways I've found to check whether I actually understand it.
+
+📫 Find Me
+
+- GitHub: "Vatsal-Shashwat" (https://github.com/Vatsal-Shashwat)
+- TryHackMe: "VatsalShashwat" (https://tryhackme.com/p/VatsalShashwat)
+- Instagram: "Cybersecurity Content" (https://www.instagram.com/cybershieldinsight/)
+
+If something here catches your eye, feel free to open an issue or reach out. I'm always up for a good technical discussion or a chance to learn from someone else's approach.
+
+---
+
+Still learning. Still building. One project at a time.
